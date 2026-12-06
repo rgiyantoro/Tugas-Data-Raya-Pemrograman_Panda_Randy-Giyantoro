@@ -1,0 +1,11 @@
+student_id,age,gender,study_hours_per_day,exam_score,cgpa,academic_performance
+137,22,Male,7.7,100.0,4.0,Good
+174,23,Female,5.9,100.0,4.0,Good
+296,21,Male,6.8,100.0,4.0,Good
+312,23,Female,6.1,100.0,4.0,Good
+325,25,Female,6.3,100.0,4.0,Good
+420,21,Male,6.0,100.0,4.0,Good
+738,20,Male,5.6,100.0,4.0,Good
+780,24,Male,6.9,100.0,4.0,Good
+798,21,Female,7.0,100.0,4.0,Good
+815,24,Female,5.0,100.0,4.0,Good
